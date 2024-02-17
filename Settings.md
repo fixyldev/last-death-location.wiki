@@ -1,12 +1,16 @@
 ## Description
-Settings provide a way for users to customize their experience with the datapack. Settings are organized into three different sub-categories: "Chat", "Environment", and "System". Users can reset these settings to their default values at any time.
+Settings provide a way for users to customize their experience with the datapack. These settings are specific to each user. They are organized into three different sub-categories: "Chat", "Environment", and "System". Users can reset these settings to their default values at any time. An option is marked as `enabled` if the button is green and underlined. Otherwise, it is marked as `disabled`.
 
 ## Sub-Categories
 ### Chat
+![1.3.1](images/1.3.1.png)
 - `Automated display`: Determines whether the death position is automatically displayed after death.
 
 ### Environment
+![1.3.2](images/1.3.2.png)
 - `Create cuboid`: Specifies whether a cuboid is created at the death position after death.
 
 ### System
+![1.3.3](images/1.3.3.png)
 - `Log history`: Indicates whether deaths are logged as a history.
+- `Clear history`: Clears the entire death history.
