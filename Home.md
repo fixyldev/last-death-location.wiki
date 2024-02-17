@@ -1,0 +1,1 @@
+Welcome to the "Last Death Location" datapack wiki! This is the place to find information about the available commands and functions. There's also a section dedicated to explaining the menu provided by the datapack. Please note that the wiki is currently in development and will be completed over time.
