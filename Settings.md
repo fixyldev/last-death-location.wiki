@@ -1,5 +1,5 @@
 ## Description
-Settings provide a way for users to customize their experience with the datapack. These settings are specific to each user. They are organized into three different sub-categories: "Chat", "Environment", and "System". Users can reset these settings to their default values at any time. An option is marked as `enabled` if the button is green and underlined. Otherwise, it is marked as `disabled`.
+Settings provide a way for players to customize their experience with the datapack. These settings are specific to each player. They are organized into three different sub-categories: "Chat", "Environment", and "System". Players can reset these settings to their default values at any time. An option is marked as `enabled` if the button is green and underlined. Otherwise, it is marked as `disabled`.
 
 ## Sub-Categories
 ### Chat
