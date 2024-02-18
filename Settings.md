@@ -3,14 +3,14 @@ Settings provide a way for players to customize their experience with the datapa
 
 ## Sub-Categories
 ### Chat
-![1.3.1](images/1.3.1.png)
+![1.3.1](images/1.3.1.webp)
 - `Automated display`: Determines whether the death position is automatically displayed after death.
 
 ### Environment
-![1.3.2](images/1.3.2.png)
+![1.3.2](images/1.3.2.webp)
 - `Create cuboid`: Specifies whether a cuboid is created at the death position after death.
 
 ### System
-![1.3.3](images/1.3.3.png)
+![1.3.3](images/1.3.3.webp)
 - `Log history`: Indicates whether deaths are logged as a history.
 - `Clear history`: Clears the entire death history.

@@ -8,21 +8,21 @@ The datapack-wide menu is the primary way for players to interact with the datap
 
 ## Paths
 ### Last Death Location
-![1](images/1.png)
+![1](images/1.webp)
 This is the main menu. It provides buttons to navigate into the different sections of the menu.
 
 ### Last Death Location / Location
-![1.1](images/1.1.png)
+![1.1](images/1.1.webp)
 This menu displays your most recent death location. This is also the menu that one will automatically see after death if this [option](https://github.com/fixyldev/LastDeathLocation/wiki/Settings#chat) is enabled.
 
 ### Last Death Location / History
-![1.2](images/1.2.png)
+![1.2](images/1.2.webp)
 This menu displays your last 16 deaths, including your most recent one. It also shows the in-game day when the death occurred.
 
 ### Last Death Location / Settings
-![1.3](images/1.3.png)
+![1.3](images/1.3.webp)
 This is the settings menu. There are three different [sub-categories](https://github.com/fixyldev/LastDeathLocation/wiki/Settings#sub-categories). The "Reset settings" button will reset all your settings to the default settings. This button is grayed out if you already have the default settings applied.
 
 ### Last Death Location / About
-![1.4](images/1.4.png)
+![1.4](images/1.4.webp)
 This is the about page. The "Version" button will display the current version as well as a copyright notice. The three buttons below are links to useful resources.
