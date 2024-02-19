@@ -13,5 +13,4 @@
 - [Changelog](https://modrinth.com/datapack/last-death-location/changelog)
 
 ## Download
-- [Modrinth](https://modrinth.com/datapack/last-death-location)
-<br>
+- [Modrinth](https://modrinth.com/datapack/last-death-location)<br>
