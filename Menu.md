@@ -13,7 +13,7 @@ This is the main menu. It provides buttons to navigate into the different sectio
 
 ### Last Death Location / Location
 ![1.1](images/1.1.webp)
-This menu displays your most recent death location. This is also the menu that one will automatically see after death if this [option](https://github.com/fixyldev/LastDeathLocation/wiki/Settings#chat) is enabled.
+This menu displays your most recent death location. This is also the menu that one will automatically see after death if this [option](Settings#chat) is enabled.
 
 ### Last Death Location / History
 ![1.2](images/1.2.webp)
@@ -21,7 +21,7 @@ This menu displays your last 16 deaths, including your most recent one. It also 
 
 ### Last Death Location / Settings
 ![1.3](images/1.3.webp)
-This is the settings menu. There are three different [sub-categories](https://github.com/fixyldev/LastDeathLocation/wiki/Settings#sub-categories). The "Reset settings" button will reset all your settings to the default settings. This button is grayed out if you already have the default settings applied.
+This is the settings menu. There are three different [sub-categories](Settings#sub-categories). The "Reset settings" button will reset all your settings to the default settings. This button is grayed out if you already have the default settings applied.
 
 ### Last Death Location / About
 ![1.4](images/1.4.webp)

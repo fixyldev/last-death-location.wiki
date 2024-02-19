@@ -22,7 +22,7 @@
 5. If the server is still running, do `/reload`. Otherwise, start the server as usual.
 
 ## Uninstallation
-1. Do [`/function ldl:_uninstall`](https://github.com/fixyldev/LastDeathLocation/wiki/Functions---Uninstall) to properly delete all references of the datapack in your world.
+1. Do [`/function ldl:_uninstall`](Functions---Uninstall) to properly delete all references of the datapack in your world.
 2. Do `/datapack disable <datapack>`.
 3. Locate your world folder.
 4. Open the `datapacks` folder.
