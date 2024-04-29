@@ -1,8 +1,8 @@
 ## Why is Version 2 No Longer Available on CurseForge?
 There are a few reasons why "Last Death Location" version 2.0 and later is no longer available on CurseForge:
-- The version management is awful.
-- The new UI has bugs.
-- CurseForge does not properly support datapacks.
+- The version management was awful.
+- The new UI had bugs.
+- CurseForge did not properly support datapacks.
 - Managing two download pages requires more effort than just one.
 
 ## Why is There Even a Version 2?
