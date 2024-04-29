@@ -10,7 +10,7 @@ Welcome to the "Last Death Location" datapack wiki! This wiki serves as a compre
 - [FAQ](FAQ)
 
 ## Versions
-Versions follow semantic versioning (Major.Minor.Patch). Starting from version 2, the patch number is no longer displayed when it is zero. Below is a list of all versions that will receive **patches and potentially new features**.
+Versions follow semantic versioning (Major.Minor.Patch) starting from version 2.0. Below is a list of all versions that will receive **patches and potentially new features**.
 
 | Version | Maintained |
 |---------|------------|
