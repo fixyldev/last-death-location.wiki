@@ -4,7 +4,7 @@
 2. Click on `Data Packs`.
 3. Click on `Open Pack Folder`.
 4. Place the downloaded zip archive into the opened folder.
-5. Drag the datapack, like a resourcepack, to the right side to enable it.
+5. Drag the data pack, like a resource pack, to the right side to enable it.
 6. Click `Done` and proceed with your world generation.
 
 ### Existing World
@@ -22,8 +22,8 @@
 5. If the server is still running, do `/reload`. Otherwise, start the server as usual.
 
 ## Uninstallation
-1. Do [`/function ldl:_uninstall`](Functions---Uninstall) to properly delete all references of the datapack in your world.
-2. Do `/datapack disable <datapack>`.
+1. Do [`/function ldl:_uninstall`](Functions---Uninstall) to properly delete all references of the data pack in your world.
+2. Do `/datapack disable <data pack>`.
 3. Locate your world folder.
 4. Open the `datapacks` folder.
 5. Delete the zip archive.

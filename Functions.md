@@ -1,5 +1,5 @@
 ## Description
-Functions provide a means for server operators to manage the datapack. They can also be utilized to completely uninstall the datapack when necessary.
+Functions provide a means for server operators to manage the data pack. They can also be utilized to completely uninstall the data pack when necessary.
 
 ## Functions
 - [ldl:_clear_histories](Functions---Clear-Histories)
