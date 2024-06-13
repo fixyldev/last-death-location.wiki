@@ -14,6 +14,7 @@ Versions follow semantic versioning (Major.Minor.Patch) starting from version 2.
 
 | Version | Maintained |
 |---------|------------|
+| 2.0.1   | ✅ |
 | 2.0     | ✅ |
 | 1.0.x   | ❌ |
 | < 1.0   | ❌ |
