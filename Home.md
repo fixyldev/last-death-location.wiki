@@ -10,14 +10,12 @@ Welcome to the "Last Death Location" data pack wiki! This wiki serves as a compr
 - [FAQ](FAQ)
 
 ## Versions
-Versions follow semantic versioning (Major.Minor.Patch) starting from version 2.0. Below is a list of all versions that will receive **patches and potentially new features**.
+Versions follow semantic versioning (Major.Minor.Patch) starting from version 2.0. Below is a list of all versions that may receive **patches and updates**.
 
-| Version | Maintained |
-|---------|------------|
-| 2.0.1   | ✅ |
-| 2.0     | ✅ |
-| 1.0.x   | ❌ |
-| < 1.0   | ❌ |
+| Version  | Maintained |
+|----------|------------|
+| >= 2.0   | ✅ |
+| <= 1.0.x | ❌ |
 
 ### Version 2
 Version 2 is the latest version of "Last Death Location". It is no longer compatible with version 1 (legacy). For more details on this, please see [here](FAQ#is-version-2-compatible-with-version-1). This version includes **all the key features** from version 1 (legacy), as well as a **death history** with up to 16 slots. Additionally, it offers an enhanced menu with the capability to **directly copy a teleport command** to the death point right from the menu.
