@@ -1,4 +1,4 @@
-Welcome to the "Last Death Location" data pack wiki! This wiki serves as a comprehensive resource for information about the available **commands and functions**. There's also a section dedicated to explaining the menu provided by the data pack. Please note, the information here pertains to **version 2.0 and later** of the data pack.
+Welcome to the Last Death Location wiki! This wiki serves as a comprehensive resource for information about the available **commands and functions**. There's also a section dedicated to explaining the menu provided by the data pack. Please note, the information here pertains to **the latest version** of the data pack.
 
 ## Pages
 - [Commands](Commands)
@@ -10,12 +10,16 @@ Welcome to the "Last Death Location" data pack wiki! This wiki serves as a compr
 - [FAQ](FAQ)
 
 ## Versions
-Versions follow semantic versioning (Major.Minor.Patch) starting from version 2.0. Below is a list of all versions that may receive **patches and updates**.
+Versions follow semantic versioning (major.minor.patch) starting from version 2.0. Also starting from version 2.0, data pack versions are laid out in a way, that version numbers are only incremented when:
 
-| Version  | Maintained |
-|----------|------------|
-| >= 2.0   | ✅ |
-| <= 1.0.x | ❌ |
+- New features are added
+- Bugs are resolved
+- Compatibility work needs to be done
+
+So if another (potentially newer) game version of Minecraft has the same data pack version on Modrinth, updating is not necessary, unless you want the [pack format](https://minecraft.wiki/w/Pack_format) to match.
+
+### Maintenance
+Only the **latest game version** of Minecraft will be maintained. This means it will receive bug-fixes, and will be updated to the latest release of Minecraft respectively.
 
 ### Version 2
 Version 2 is the latest version of "Last Death Location". It is no longer compatible with version 1 (legacy). For more details on this, please see [here](FAQ#is-version-2-compatible-with-version-1). This version includes **all the key features** from version 1 (legacy), as well as a **death history** with up to 16 slots. Additionally, it offers an enhanced menu with the capability to **directly copy a teleport command** to the death point right from the menu.
