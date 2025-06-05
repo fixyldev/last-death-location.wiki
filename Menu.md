@@ -1,10 +1,10 @@
 ## Description
-The data pack-wide menu is the primary way for players to interact with the data pack. The menu uses paths, similar to a filesystem, to determine which page of the menu should be displayed. The path can always be seen at the top of the menu window, with the current location in the path underlined.
+The data pack-wide menu is the primary way for players to interact with the data pack. The menu uses paths, similar to a hierarchical file system, to determine which page of the menu should be displayed. The path can always be seen at the top of the menu window, with the current location in the path underlined.
 
 ## Navigation
 - Click the desired path at the top of the menu window to navigate backwards in the path.
 - Click a button inside the menu window to delve deeper into the path.
-- Click the arrows at the bottom of the menu window to navigate between pages within a single path.
+- Click the arrows at the bottom of the menu window (if present) to navigate between pages within a single path.
 
 ## Paths
 ### Last Death Location
