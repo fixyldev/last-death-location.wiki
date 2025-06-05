@@ -18,6 +18,7 @@ This menu displays your most recent death location. This is also the menu that o
 ### Last Death Location / History
 ![1.2](images/1.2.webp)
 This menu displays your last 16 deaths, including your most recent one. It also shows the in-game day when the death occurred.
+The first page might be redundant to the `Last Death Location / Location` menu, but is instead fetched from the data pack's storage instead of the actual data present on the player.
 
 ### Last Death Location / Settings
 ![1.3](images/1.3.webp)
