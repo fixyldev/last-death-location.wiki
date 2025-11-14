@@ -9,7 +9,7 @@
 
 ## Useful Resources
 - [FAQ](FAQ)
-- [Issues](https://github.com/fixyldev/LastDeathLocation/issues)
+- [Issues](https://github.com/fixyldev/last-death-location/issues)
 - [Changelog](https://modrinth.com/datapack/last-death-location/changelog)
 
 ## Download
